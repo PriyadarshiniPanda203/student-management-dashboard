@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./index.css">
+    <title>Document</title>
+
+</head>
+<body>
+    <section>
+       <nav>
+        <h1>🎓  Student Dashboard</h1>
+        <p>Frontend UI Designer</p>
+       </nav> 
+
+       <div class="div-1">
+        <h2> 🧑‍🎓 Student profile</h2>
+        <p><strong>Name:</strong> <span id="name">Guest</span></p>
+        <p><strong>Course:</strong> <span id="couse">MCA</span></p>
+        <p><strong>Marks:</strong> <span id="marks">75</span></p>
+        <p><strong>Status:</strong> <span id="active">. Active</span></p>
+       </div>
+
+       <!-- action buttons -->
+        <div class="div-2">
+           <h2>🎬 Quick Actions</h2>
+           <div class="button">
+            <button  id="btn-change">Change Name</button>
+            <button id="btn-incmark">Increase Marks</button>
+            <button id="btn-darkmode">Dark Mode</button>
+            <button id="btn-hideprfl">Hide Profile</button>
+        </div> 
+        </div>
+
+        <!-- adding input fields and buttons -->
+        <div class="div-3">
+         <h2>➕ Add Student</h2>
+         <input  type="text" placeholder="Enter student name">
+         <button id="btn-addstudent">Add Student</button>
+
+        </div>
+        
+       <!-- search students -->
+       <div class="div-4">
+        <h2>🔍Search Student</h2>
+        <input id="search" type="text" placeholder="Search Student">
+
+       </div>
+
+       <!-- students list -->
+        <div class="div-5">
+            <h2> 📋Student List</h2>
+            <ul type="none" id="studentlist" >
+                <li>
+                    🧑‍🎓 Guest 
+                     <span>✏️ 🗑️</span>
+                </li>
+                <li>
+                    🧑‍🎓 Rahul
+                     <span>✏️ 🗑️</span>
+                </li>
+                <li>
+                    🧑‍🎓 Priya
+                     <span>✏️ 🗑️</span>
+                </li>
+            </ul>
+        </div>
+
+         <!--save button -->
+         <div class="div-6">
+      <button  class="savebtn">💾 Save Data</button>
+       </div>
+    </section>
+   
+</body>
+</html>
